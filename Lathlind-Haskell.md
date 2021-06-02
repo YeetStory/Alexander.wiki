@@ -1,0 +1,4 @@
+ lathlind was the first born of the haskell family, born April 1st 2067 in yeet. he early on showed his love for planes by stealing Cody's private plane and flying around 6 miles before crash landing next to Cody's house, he was only 7. After becoming 12, lathlind entered the Cozda pilot academy for young pilots and became the best pilot in recorded history. But after six wars and Cody's death during operation stronghold, lathlind retired with sydney Jeans and  lived some were in the wilderness around yeet For around 20 years then had returned to take the fight back to the Conqueror and to become king to let Thea to have less stress and to do what he was supposed to do anyway.
+Lathlind has European ancestry meaning he has tan skin, he's 6'0ft, and is a semi buff dude with really dirty blonde hair
+Lathlind's only handheld weapon is a PM28 pistol, but he also carries a standard Arcadian Military knife.
+His armor is a standard issue Arcadian flight suit.
