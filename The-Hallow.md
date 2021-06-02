@@ -1,0 +1,3 @@
+A safe and sound biome at first, with bright blue grass, pink water (that, if collected, makes an extremely sweet beverage,) and rainbow colored trees. This biome quickly turns dangerous when it’s fairytale creatures strike at anything deemed “Not Pure.” This biome uses crystal shards to its advantage. It’s most powerful threat is the Empress of Light, a fairy Goddess who uses her near unbeatable power to continuously spread the hallow, and make a quick end to anyone deemed Impure.
+
+Nebula has shown great interest in these Beings, and has went out on multiple occasions and researched the beings of these places. He has also spoken with numerous scientists on a way to fight these beings off, or at least, fight them back.
