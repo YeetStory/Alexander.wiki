@@ -1,0 +1,2 @@
+Fredrick is from the record in the pangean database, a highly decorated pangean general, Fredrick is reported to be best friends with Cody during the crusades taking victory after victory, in mythology Fredrick has never had a defeat and that earned him the nickname Der Unzerbrechlich Meaning the unbreakable in German. Fredrick was last reported in 1821. But now he has been found in an old house in Victoria, after the team found him they ask him to join the war against the legion to which he responded "Hell yeah, I'm up for some revenge".
+
