@@ -1,0 +1,1 @@
+ Huk was born one year after the flood of yeet, with his twin brother Nick. Huk was like his brother a special husky, he had a special trait which was strategy which is rare for a dog. He died during operation bastion to erosion killing his ship in one shot, all that was found was his collar which was bent. Huks' collar and was left of his ship now rests on memorial island.
