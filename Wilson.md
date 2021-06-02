@@ -1,0 +1,1 @@
+ Begin report. Wilson is thought of being born on an island off the coast of Victoria or of the coast of eastern pangean. Wilson is Nick's only best friend left and Wilson knows this, Wilson is an unknown dog, so when I get more info I'll update this report. End report.
