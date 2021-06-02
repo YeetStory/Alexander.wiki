@@ -1,0 +1,4 @@
+Amber was born on ____ in Arcadia a few years after operation waterhole. Amber, like her siblings, entered Pangean Military training, this time Amber entered Cozda generals academy, quickly showing her skill with strategy becoming the second best to ever graduate (best is Cody Haskell). Currently Amber is missing after a short skirmish in yeetus
+Amber is described has having tan skin, 5'1ft in height, skinny and has mixed hair, her hair is a mix of white and dirty blonde
+Anna weapons are a modified Compound bow with a wide variety of arrows, she also has Cody's gun which he had given her during operation stronghold.
+Her armor is a modified ARC trooper set of armor, mainly modified for her short feminine body. Some major changes are an improved version of the Helmets hud, new blast proof coppola, and a new kevlar skirt.
