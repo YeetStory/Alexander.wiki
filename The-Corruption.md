@@ -1,0 +1,2 @@
+A vicious infection with a purple hue, an overall scent of rotting matter, and water that is so unsafe to drink that it will literally kill you in a single sip. The creatures that this biome touched quickly broke down, and evolved into infectious monsters that have powerful Cursed Flames by their side. It’s most powerful threat is the Eater of Worlds, a massive worm that bores holes into entire worlds to house the creatures of the corruption.
+
