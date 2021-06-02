@@ -1,0 +1,3 @@
+A rare virus that, when effects a celestial, corrodes the mental functions/runes of said Celestial, essentially turning the effected celestial into a mindless murder machine. There have been very few cases of this disease, and when it does appear in a celestial, Nebula and other celestials quickly erase the celestial in question, even if it’s higher up then Nebula.
+Oddly enough, Specific celestials show immunity to the virus’s more serious effects, and after a week of time, go back to normal. Nebula and Star are 2 examples of these “immunes”.
+Note from Jason: I’ve had ideas about this since Yeet, so it would be a nice addition I think.
