@@ -1,0 +1,1 @@
+Active: The Regime: The Regime are a Mirror versions of the Guardians, The are Very Evil in their own way, their ships are made of flesh, easily countered by flammable weaponry, Emma Refers to the as the soft underbelly of The Legion, And As Opposites They are also very Stupid in military tactics.
