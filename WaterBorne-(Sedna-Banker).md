@@ -1,0 +1,1 @@
+ Sedna Banker was A Temporary Villain And Had the Abilities to Use Water and Make Tentacles Out Of Water, The Are Usually Slimy And Radioactive, She later died because Of A Tactical Sniper That Shot her in the back. Killing Her.
