@@ -1,0 +1,1 @@
+born in Cella in 1768 l'Cather (from pangean records) was a lieutenant under Cody's command from 1782 to 1967 then going to the pangean peace corp. After around fifty years of peace keeping he disappeared and is currently being searched by Pangean to have for officers for the war against the legion.
