@@ -1,0 +1,1 @@
+ Petra II is the daughter of Nebula’s oddly magical Parrot Petra. Just like Petra, she has a mental capacity equal to an average human, and can form fluent english sentences thanks to this. Although she is classified as anomaly 0006, she isn’t dangerous in any way, and due to this, she has no containment planned.
