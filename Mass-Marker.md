@@ -1,0 +1,1 @@
+Mass Marker Is A Rogue Serial Killer, For Some Odd Reason He Decapitates People In Public and Using Spray Paint And Other Peoples Bones to Kill Them. 
