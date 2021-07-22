@@ -1,3 +1,3 @@
-An Ancient Assassin that has traveled across the globe and has met Alexander Lopez and became friends. They both helped the First Rebuilding Of Yeet and Then Ezio had to go into hiding, as he was being hunted by SinChina’s Emperor. 
+Ezio Roma: He was born in an Italian town in an unknown country. His family was killed because they did not like the monarchy. He was forced into the military and was the best with a blade. He made improvements to his blade and created a launcher that was attached to his arm and called it “The Snake Bite”. At the age of 22, he had faked his death to run away from the monarchy and military after learning the truth about his parents, he has killed throughout the ages of the Medieval of the year 999 AD, Renaissance, Colonial, Industrial Revolution, and Modern eras
 
-He Is Currently In Yeetus.  
+He started the council of Assassins and he is still a alive today, he nickname is “The Eagle”
