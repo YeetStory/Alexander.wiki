@@ -1,0 +1,2 @@
+The Guardian Of The Seas, She protect all that 
+She was the First to retire as humans began exploration under the sea, her humanoid form was light blue hair with a water like dress, her powers consist of controlling the flow of water in her given area and can talk to marine life. Even though her goal was to protect humans, she hated humans the most. She also has a trident that can pierce any kind of armor or skin.
