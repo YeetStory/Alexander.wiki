@@ -1,0 +1,1 @@
+He is the Amazon of the Celestials and ruler of the forests, She will project the jungle with her life, her powers are x10 more powerful than Ivy’s she is know to never take her humanoid form, He is the most nicest to humans but is rarely seen that is why her gender is unknown. She is also not known if she is retired but a lot of people assume she is retired as she does not care.
