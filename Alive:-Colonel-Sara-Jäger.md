@@ -1,0 +1,2 @@
+Sara Jäger is a Colonel in the Arcadian army. She has long brown hair, blue eyes, is around 5’3, and is described commonly as a White female in her mid thirties with no significant other. She is the secret leader of the political group known as the Democratic party of Arcadia or the DPA. Sara's motivations are to make Arcadia a democratic nation with the people voting in their leaders, not a lineage of royals. She has no grudge against the Haskell family. Sara just wants the best nation Arcadia can be.
+
